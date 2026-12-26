@@ -1,6 +1,5 @@
 using SurrogatesBase
 using AllocCheck
-using LinearAlgebra
 using Test
 
 # This file demonstrates allocation testing for surrogate implementations.
